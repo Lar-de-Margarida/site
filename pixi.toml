@@ -1,0 +1,28 @@
+[workspace]
+name = "lar-de-margarida-site"
+version = "1.0.0"
+description = "Site institucional via Eleventy gerenciado via Pixi"
+channels = ["conda-forge"]
+platforms = ["win-64", "linux-64", "osx-64", "osx-arm64"]
+
+[dependencies]
+nodejs = ">=18,<21"
+
+[tasks]
+# instala as dependências do projeto (equivalente ao "npm install" cru)
+install = "npm install"
+
+# sobe o servidor de desenvolvimento em http://localhost:8080
+start = "npm start"
+
+# gera o build de produção na pasta /public
+build = "npm run build"
+
+# roda o servidor proxy do Netlify CMS (rodar em paralelo ao "start", em outro terminal)
+cms = "npx netlify-cms-proxy-server"
+
+# checa vulnerabilidades nas dependências
+audit = "npm audit"
+
+# corrige vulnerabilidades sem quebrar compatibilidade
+audit-fix = "npm audit fix"

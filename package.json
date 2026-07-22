@@ -1,0 +1,28 @@
+{
+  "name": "lar-de-margarida-site",
+  "version": "1.0.0",
+  "description": "Site institucional do Lar de Margarida, construído com Eleventy e CMS integrado",
+  "main": "index.js",
+  "scripts": {
+    "start": "eleventy --serve",
+    "build": "eleventy"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lar-de-margarida/site.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/lar-de-margarida/site/issues"
+  },
+  "homepage": "https://github.com/lar-de-margarida/site#readme",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.6",
+    "@11ty/eleventy-navigation": "^0.3.5"
+  },
+  "dependencies": {
+    "@11ty/eleventy-img": "^6.0.4"
+  }
+}
