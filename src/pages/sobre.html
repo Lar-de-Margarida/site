@@ -1,0 +1,77 @@
+---
+layout: 'base.html'
+description: "Conheça a história do Lar de Margarida: uma ONG dedicada ao acolhimento, proteção e desenvolvimento de crianças e adolescentes em Cabo Frio, RJ."
+metaTitle: 'Quem Somos | Lar de Margarida'
+tagTitle: 'Quem Somos'
+preloadImg: '/images/contato2-1920w.webp'
+preloadCSS: '/css/sobre.css'
+permalink: 'sobre/'
+eleventyNavigation:
+    key: Quem Somos
+    order: 200
+---
+
+<!-- Insira código html abaixo -->
+
+<!-- ============================================ -->
+<!--                    LANDING                   -->
+<!-- ============================================ -->
+
+<section id="int-hero">
+  <h1 id="home-h">Quem Somos</h1>
+  {% image './src/images/contato2.png', 'banner lar de margarida', '', 'lazy', '(max-width: 850px) 850px, 1920px'%}
+</section>
+
+<!-- ============================================ -->
+<!--                 Lado a Lado                  -->
+<!-- ============================================ -->
+
+<section id="sbs">
+  <div class="cs-container">
+    <!-- Seção da imagem à esquerda -->
+    <div class="cs-left">
+      {% image './src/images/contato.png', 'banner lar de margarida', 'cs-picture cs-picture1', 'lazy'%}
+      {% image './src/images/contato2.png', 'banner lar de margarida', 'cs-picture cs-picture2', 'lazy'%}
+    </div>
+    <!-- Seção de conteúdo à direita-->
+    <div class="cs-right">
+      <span class="cs-topper">Nossa Origem</span>
+      <h2 class="cs-title">Uma História de Resiliência e Amor</h2>
+      <p class="cs-text">
+        A história do Lar de Margarida começou em 2017, idealizada por [R], que percebeu a urgência de oferecer um
+        refúgio seguro para crianças e adolescentes em situação de abandono e vulnerabilidade social em Cabo Frio.
+        O que iniciou como um esforço para acolher poucos jovens, rapidamente se transformou em uma instituição
+        essencial para o apoio de dezenas de vidas.
+      </p>
+      <p class="cs-text">
+        Hoje, amparados pelo Estatuto da Criança e do Adolescente (ECA), funcionamos como um centro de convivência.
+        Recebemos os assistidos semanalmente, aos finais de semana ou conforme a disponibilidade, oferecendo um refúgio
+        longe dos riscos das ruas.
+        Nossos projetos focam na restauração da autoestima, no apoio à escolarização e no fortalecimento dos vínculos
+        familiares.
+      </p>
+      <p class="cs-text">
+        Investimos em atividades pedagógicas, culturais, esportivas e de cidadania, garantindo que cada participante
+        tenha suas necessidades de afeto e atenção atendidas, além de um ambiente livre para descobrir seus talentos e
+        potencial.
+      </p>
+      <a href="" class="button-solid">Conheça Nossos Projetos</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================ -->
+<!--             Chamado Para Ação                -->
+<!-- ============================================ -->
+
+<section id="cta">
+  <div class="container">
+    <h2 class="title">Faça Parte Dessa <br> <span style="color: #FFBA19;">Corrente do Bem</span></h2>
+    <p>
+      Sua ajuda é fundamental para continuarmos transformando a realidade de tantas crianças. Seja com uma doação, tempo
+      como voluntário ou divulgando nosso trabalho, você também pode fazer a diferença.
+    </p>
+    <a href="/apoie" class="button-solid">Descubra Como Ajudar</a>
+  </div>
+  {% image './src/images/contato2.png', 'banner lar de margarida', '', 'lazy', '(max-width: 400px) 400px, (max-width: 850px) 850px, 1920'%}
+</section>
