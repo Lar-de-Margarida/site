@@ -1,0 +1,316 @@
+---
+layout: 'base.html'
+description: 'Lar de Margarida: acolhimento e educação para crianças em Cabo Frio, RJ'
+metaTitle: 'Lar de Margarida | Início'
+tagTitle: 'Início'
+preloadImg: '/images/landing-1920w.webp'
+preloadCSS: '/css/local.css'
+permalink: '/'
+eleventyNavigation:
+  key: Início
+  order: 100
+---
+<!-- Insira código html abaixo -->
+
+<!-- ============================================ -->
+<!--                    Hero                      -->
+<!-- ============================================ -->
+
+<section id="hero">
+  <div class="cs-container">
+    <div class="cs-flex-group">
+      <span class="cs-topper">Cuidado e acolhimento em Cabo Frio</span>
+      <h1 class="cs-title">Tornando o Mundo um Pouco Melhor</h1>
+      <p class="cs-text">
+        O Lar de Margarida é um espaço de amor, acolhimento e desenvolvimento para crianças
+        e adolescentes em situação de vulnerabilidade social.
+      </p>
+      <a href="/fale-conosco" class="cs-button-solid">Como Ajudar</a>
+      <a href="/atividades" class="cs-button-transparent">
+        <img
+          class="cs-img"
+          loading="lazy"
+          decoding="async"
+          src="/assets/svgs/play.svg"
+          alt="ícone de play"
+          width="17"
+          height="17"
+        />
+        Nossas Atividades
+      </a>
+    </div>
+  </div>
+
+  <!-- Imagem de Fundo -->
+  {% image './src/images/landing.jpg', 'flores', 'cs-picture', 'eager', '(max-width: 400px) 400px, (max-width: 850px) 850px, 1920px'%}
+</section>
+
+<!-- ============================================ -->
+<!--                  Atividades                  -->
+<!-- ============================================ -->
+
+<section id="services" class="services">
+  <!-- Ícones podem ser criados ou obtidos de fontes gratuitas -->
+  <div class="card">
+    <picture>
+      <img
+        aria-hidden="true"
+        decoding="async"
+        src="/assets/svgs/atividade1.svg"
+        alt="atividade"
+        width="48"
+        height="48"
+/>
+    </picture>
+    <h2>Acolhimento Institucional</h2>
+    <p>Oferecemos um lar seguro e acolhedor, garantindo amor para quem mais precisa.</p>
+  </div>
+  <div class="card">
+    <picture>
+      <img
+        aria-hidden="true"
+        decoding="async"
+        src="/assets/svgs/atividade2.svg"
+        alt="atividade"
+        width="48"
+        height="48"
+/>
+    </picture>
+    <h2>Educação e Cultura</h2>
+    <p>Apoio escolar, aulas de música, artes e esportes para desenvolver o potencial de cada criança.</p>
+  </div>
+  <div class="card">
+    <picture>
+      <img
+        aria-hidden="true"
+        decoding="async"
+        src="/assets/svgs/atividade3.svg"
+        alt="atividade"
+        width="48"
+        height="48"
+/>
+    </picture>
+    <h2>Saúde e Bem-estar</h2>
+    <p>Atendimento médico, psicológico e social para garantir a saúde física e mental dos assistidos.</p>
+  </div>
+</section>
+
+<!-- ============================================ -->
+<!--                 Lado a Lado                  -->
+<!-- ============================================ -->
+
+<section id="sbs">
+  <div class="cs-container">
+    <!-- Seção da imagem à esquerda -->
+    <div class="cs-left">
+      {% image './src/images/contato.png', 'foto1', 'cs-picture cs-picture1', 'lazy'%}
+      {% image './src/images/contato2.png', 'foto2', 'cs-picture cs-picture2', 'lazy'%}
+    </div>
+    <!-- Seção de conteúdo à direita-->
+    <div class="cs-right">
+      <span class="cs-topper">Nossa História</span>
+      <h2 class="cs-title">O Lar de Margarida</h2>
+      <p class="cs-text">
+        Há mais de 8 anos, o Lar de Margarida dedica-se a transformar a realidade de crianças e adolescentes de Cabo Frio e região.
+        Nascemos do desejo de proporcionar um ambiente de proteção e afeto para aqueles que enfrentam situações de risco.
+      </p>
+      <p class="cs-text">
+        Acreditamos que todo jovem merece a chance de sonhar e alcançar seu potencial pleno.
+        Através de projetos sociais e do apoio de pessoas como você, construímos diariamente um futuro melhor para eles.
+      </p>
+      <div class="cs-flex-group">
+        <p class="cs-flex-p">
+          Nosso compromisso é com o amor, o respeito e a dignidade humana. Cada sorriso aqui é uma vitória da nossa comunidade.
+        </p>
+        <span class="cs-name">R</span>
+        <span class="cs-job">Diretora e Presidente</span>
+        <img
+          class="cs-quote-icon"
+          loading="lazy"
+          decoding="async"
+          src="/assets/svgs/citacao.svg"
+          alt="citação"
+          width="136"
+          height="77"
+        />
+      </div>
+      <a href="/about" class="button-solid">Descubra Mais</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================ -->
+<!--       Conteúdo Extra para Ranqueamento       -->
+<!-- ============================================ -->
+
+<section id="sbs-r">
+  <div class="cs-container">
+    <!-- Seção da imagem à esquerda -->
+    <div class="cs-left">
+      {% image './src/images/contato2.png', 'banner lar de margarida', 'cs-picture cs-picture1', 'lazy'%}
+      {% image './src/images/contato.png', 'banner lar de margarida', 'cs-picture cs-picture2', 'lazy'%}
+    </div>
+    <!-- Seção de conteúdo à direita-->
+    <div class="cs-right">
+      <span class="cs-topper">Nosso Impacto</span>
+      <h2 class="cs-title">Como transformamos vidas</h2>
+      <p class="cs-text">
+        Nosso trabalho vai muito além do acolhimento básico. Promovemos a reintegração familiar sempre que possível,
+        combatemos a evasão escolar e preparamos os jovens para um futuro digno e produtivo na sociedade.
+      </p>
+      <p class="cs-text">
+        Atuamos em conjunto com a Secretaria de Assistência Social, conselheiros tutelares e uma rede de voluntários incrível.
+        Nosso objetivo é quebrar o ciclo de pobreza e vulnerabilidade, oferecendo ferramentas para que essas crianças se tornem adultos realizados e cidadãos conscientes.
+      </p>
+      <a href="" class="button-solid">Saiba Mais</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================ -->
+<!--                   Galeria                    -->
+<!-- ============================================ -->
+
+<section id="gallery">
+  <div class="cs-container">
+    <span class="cs-topper">Nossas Ações</span>
+    <h2 class="cs-title">Momentos do Lar</h2>
+    <div class="cs-image-group">
+      <!-- Linha 1 1-->
+      <div class="cs-row cs-row-1">
+        {% image './src/images/portfolio/port1.png', 'lar1', 'cs-picture cs-picture-1', 'lazy', '(max-width: 600px) 200px, 400px'%}
+        {% image './src/images/portfolio/port4.png', 'lar4', 'cs-picture cs-picture-2', 'lazy', '(max-width: 600px) 200px, 400px'%}
+        {% image './src/images/portfolio/port7.png', 'lar7', 'cs-picture cs-picture-3', 'lazy', '(max-width: 600px) 200px, 400px'%}
+        <!-- Para adicionar mais imagens, copie e cole aqui as tags de imagem desta linha, na ordem de cs-picture-1 a cs-picture-3, e elas manterão o mesmo layout-->
+      </div>
+      <!-- Linha 2 -->
+      <div class="cs-row cs-row-2">
+        {% image './src/images/portfolio/port2.png', 'lar2', 'cs-picture cs-picture-1', 'lazy', '(max-width: 600px) 200px, 400px'%}
+        {% image './src/images/portfolio/port5.png', 'lar5', 'cs-picture cs-picture-2', 'lazy', '(max-width: 600px) 200px, 400px'%}
+        {% image './src/images/portfolio/port8.png', 'lar8', 'cs-picture cs-picture-3', 'lazy', '(max-width: 600px) 200px, 400px'%}
+      </div>
+      <!-- Linha 3 -->
+      <div class="cs-row cs-row-3">
+        {% image './src/images/portfolio/port3.png', 'lar3', 'cs-picture cs-picture-1', 'lazy', '(max-width: 600px) 200px, 400px'%}
+        {% image './src/images/portfolio/port6.png', 'lar6', 'cs-picture cs-picture-2', 'lazy', '(max-width: 600px) 200px, 400px'%}
+        {% image './src/images/portfolio/port9.png', 'lar9', 'cs-picture cs-picture-3', 'lazy', '(max-width: 600px) 200px, 400px'%}
+      </div>
+    </div>
+    <a href="/projects" class="button-solid">Ver Todos os Projetos e Atividades</a>
+  </div>
+</section>
+
+<!-- ============================================ -->
+<!--                   Depoimentos                -->
+<!-- ============================================ -->
+
+<section id="reviews">
+  <div class="cs-container">
+    <span class="cs-topper">Nossos Depoimentos</span>
+    <h2 class="cs-title">Palavras de Quem Confia no Nosso Trabalho</h2>
+    <p class="cs-text">
+      A transparência e o afeto são a base do Lar de Margarida. Confira o que mães,
+      voluntários e parceiros têm a dizer sobre a nossa jornada.
+    </p>
+    <ul class="cs-card-group">
+      <!-- Review 1 -->
+      <li class="cs-item">
+        <img
+          class="cs-item-img"
+          aria-hidden="true"
+          loading="lazy"
+          decoding="async"
+          src=""
+          alt="Foto do voluntário"
+          width="80"
+          height="80"
+/>
+        <p class="cs-item-p">
+          Ser voluntário no Lar de Margarida me mostrou o poder da transformação. Ver o sorriso dessas crianças todos os dias é a maior recompensa que poderia ter.
+          É um trabalho de amor verdadeiro.
+        </p>
+        <span class="cs-reviewer">
+          João Silva
+          <span class="cs-desc">Voluntário</span>
+        </span>
+        <img
+          class="cs-item-stars"
+          aria-hidden="true"
+          loading="lazy"
+          decoding="async"
+          src="/assets/images/depoimentos.png"
+          alt=""
+          width="240"
+          height="40"
+/>
+      </li>
+      <!-- Review 2 -->
+      <li class="cs-item">
+        <img
+          class="cs-item-img"
+          aria-hidden="true"
+          loading="lazy"
+          decoding="async"
+          src=""
+          alt="Foto da mãe"
+          width="80"
+          height="80"
+/>
+        <p class="cs-item-p">
+          O Lar acolheu minha filha em um momento de extrema dificuldade. Hoje ela está na escola, bem alimentada e feliz.
+          Não tenho palavras para agradecer a dedicação de toda a equipe.
+        </p>
+        <span class="cs-reviewer">
+          Maria S
+          <span class="cs-desc">Mãe de assistida</span>
+        </span>
+        <img
+          class="cs-item-stars"
+          aria-hidden="true"
+          loading="lazy"
+          decoding="async"
+          src="/assets/images/depoimentos.png"
+          alt=""
+          width="240"
+          height="40"
+/>
+      </li>
+    </ul>
+    <a aria-label="veja outros depoimentos" href="/depoimentos" class="button-solid">Descubra Mais</a>
+  </div>
+</section>
+<!-- ============================================ -->
+<!--             Chamada final para ação          -->
+<!-- ============================================ -->
+
+<section id="cta">
+  <div class="container">
+    <h2 class="title">
+      Quer transformar vidas? <br/>
+      Conte conosco!
+    </h2>
+    <p>
+      Sua doação, seja financeira ou de tempo como voluntário, faz toda a diferença para mantermos nosso acolhimento e nossas atividades.
+      Junte-se a nós nessa corrente do bem.
+    </p>
+    <a href="/apoie" class="button-solid">Quero Ajudar Agora</a>
+  </div>
+  {% image './src/images/criancas1.png', 'Crianças brincando com flores', '', 'lazy', '(max-width: 400px) 400px, (max-width: 850px) 850px, 1920px'%}
+</section>
+
+<script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+<script>
+  if (window.netlifyIdentity) {
+    window
+      .netlifyIdentity
+      .on('init', (user) => {
+        if (!user) {
+          window
+            .netlifyIdentity
+            .on('login', () => {
+              document.location.href = '/admin/';
+            });
+        }
+      });
+  }
+</script>
