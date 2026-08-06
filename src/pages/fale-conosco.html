@@ -1,0 +1,79 @@
+---
+layout: 'base.html'
+description: 'Entre em contato com o Lar de Margarida. Tire dúvidas, seja voluntário ou saiba como ajudar nosso trabalho de acolhimento e apoio a crianças em Cabo Frio, RJ.'
+metaTitle: 'Fale Conosco | Lar de Margarida'
+tagTitle: 'Fale Conosco'
+preloadImg: '/images/contato2-1920w.webp'
+preloadCSS: '/css/contato.css'
+permalink: 'fale-conosco/'
+eleventyNavigation:
+    key: Fale Conosco
+    order: 600
+---
+
+<!-- Insira código html abaixo -->
+
+<!-- ============================================ -->
+<!--                    LANDING                   -->
+<!-- ============================================ -->
+
+<section id="int-hero">
+  <h1 id="home-h">Fale conosco</h1>
+  {% image './src/images/contato2.png', 'banner', '', 'lazy', '(max-width: 400px) 400px, (max-width: 850px) 850px, 1920px'%}
+</section>
+
+<!-- ============================================ -->
+<!--                Formulário de contato         -->
+<!-- ============================================ -->
+
+<section id="cs-contact">
+  <div class="cs-container">
+    <form id="cs-form" name="contato" method="POST" netlify-honeypot="bot-field" data-netlify="true">
+      <div class="cs-content">
+        <span class="cs-topper">Contato</span>
+        <h2 class="cs-title">Converse Conosco</h2>
+        <p class="cs-text">
+                    Tem dúvidas, quer ser voluntário ou deseja conhecer nosso trabalho de perto? Preencha o formulário ao lado e nossa equipe entrará em contato com você o mais rápido possível.
+                </p>
+      </div>
+      <label>
+                Nome
+                <input required type="text" id="name" name="name" placeholder="Qual o seu nome?">
+      </label>
+      <label>
+                E-mail
+                <input required type="email" id="email" name="email" placeholder="Em qual e-mail podemos responder?">
+      </label>
+      <label>
+                Telefone/Celular
+                <input required type="tel" id="phone" name="phone" placeholder="Telefone/Celular">
+      </label>
+      <label>
+                Como nos encontrou
+                <input type="text" id="find" name="find-us" placeholder="Como nos encontrou?">
+      </label>
+      <label class="cs-label-message">
+                Mensagem
+                <textarea required name="Message" id="message" placeholder="O que deseja nos contar?"></textarea>
+      </label>
+      <button class="cs-button-solid" type="submit">Enviar Mensagem</button>
+    </form>
+    <div class="cs-right-section">
+      <!--E-mail-->
+      <span class="cs-header">E-mail</span>
+      <a class="cs-link" href="mailto:{{ client.email }}">{{ client.email }}</a>
+      <!--Telefone-->
+      <span class="cs-header">Telefone</span>
+      <a class="cs-link" href="https://wa.me/{{ client.phone }}" target="_blank" rel="noopener">{{ client.phoneFormatted }}</a>
+      <!--Endereço-->
+      <span class="cs-header">Endereço</span>
+      <a class="cs-link" href="{{ client.address.mapLink }}">{{ client.address.lineOne }},
+      <span class="cs-block">{{ client.address.lineTwo }}</span></a>
+
+      <!-- Imagem de fundo-->
+      <div class="cs-bg-picture">
+        {% image './src/images/contato.png', 'contato', '', 'lazy'%}
+      </div>
+    </div>
+  </div>
+</section>
