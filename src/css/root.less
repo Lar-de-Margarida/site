@@ -948,6 +948,7 @@
 @media only screen and (min-width: 64em) {
 
     #footer {
+        padding: 50/16rem 0 20/16rem; /* Reduzido de 84rem para 50rem para diminuir a altura */
         font-size:~"min(1.2vw, 1em)";
         .container {
             display: flex;
@@ -961,14 +962,15 @@
         }
 
         .left-section {
-            width: 409/16rem;
+            width: 350/16rem; /* Reduzido de 409 para dar mais espaço às listas */
             margin: 0;
             text-align: left;
 
             .logo {
                 text-align: left;
-				margin-left: 0;
-                height: 70/16rem;
+                margin-left: 0;
+                height: 60/16rem; /* Reduzido de 70 para 60 */
+                margin-bottom: 20/16rem;
             }
 
             p {
@@ -979,15 +981,20 @@
 
         .right-section {
             margin: 0;
-            width: 609/16rem;
+            width: 850/16rem; /* Aumentado de 609 para 850 para preencher a tela */
             max-width: none;
             .lists {
-                width: 96%;
-                max-width: 769/16rem;
-                margin: 0;
+                width: 100%;
                 max-width: initial;
+                margin: 0;
+                display: flex;
+                justify-content: space-between; /* Espalha as 3 colunas igualmente */
 
                 ul {
+                    padding: 0;
+                    margin-bottom: 0;
+                    margin-top: 0;
+
                     &:nth-of-type(3) {
                         margin-top: 0;
 
@@ -1028,11 +1035,12 @@
             }
         }
 
-		.credit {
-			.copyright {
-				display: inline-block;
-			}
-		}
+        .credit {
+            margin-top: 60/16rem; /* Reduzido de 100 para 60 para diminuir o espaço final */
+            .copyright {
+                display: inline-block;
+            }
+        }
     }
 }
 

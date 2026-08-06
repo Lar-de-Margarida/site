@@ -745,74 +745,106 @@
 }
 /* Pequeno Desktop */
 @media only screen and (min-width: 64em) {
-  #footer {
-    font-size: min(1.2vw, 1em);
-  }
-  #footer .container {
-    display: flex;
-    flex-direction: row;
-    flex-wrap: nowrap;
-    justify-content: space-between;
-    width: 96%;
-    max-width: 82.5rem;
-    margin: auto;
-    padding: 0;
-  }
-  #footer .left-section {
-    width: 25.5625rem;
-    margin: 0;
-    text-align: left;
-  }
-  #footer .left-section .logo {
-    text-align: left;
-    margin-left: 0;
-    height: 4.375rem;
-  }
-  #footer .left-section p {
-    text-align: left;
-    margin-left: 0;
-  }
-  #footer .right-section {
-    margin: 0;
-    width: 38.0625rem;
-    max-width: none;
-  }
-  #footer .right-section .lists {
-    width: 96%;
-    max-width: 48.0625rem;
-    margin: 0;
-    max-width: initial;
-  }
-  #footer .right-section .lists ul:nth-of-type(3) {
-    margin-top: 0;
-  }
-  #footer .right-section .lists ul:nth-of-type(3) li:first-of-type {
-    margin-bottom: 0;
-  }
-  #footer .right-section .lists ul li a {
-    position: relative;
-  }
-  #footer .right-section .lists ul li a:before {
-    content: '';
-    position: absolute;
-    display: block;
-    height: 0.125rem;
-    width: 0%;
-    background: var(--primary);
-    opacity: 1;
-    bottom: -0.1875rem;
-    left: 0;
-    transition: width .3s;
-  }
-  #footer .right-section .lists ul li a:hover:before {
-    width: 100%;
-  }
-  #footer .right-section .buttons {
-    justify-content: flex-start;
-  }
-  #footer .credit .copyright {
-    display: inline-block;
-  }
+	#footer {
+		padding: 3.125rem 0 1.25rem;
+    /* Reduzido de 84rem para 50rem para diminuir a altura */
+		font-size: min(1.2vw, 1em);
+	}
+
+	#footer .container {
+		display: flex;
+		flex-direction: row;
+		flex-wrap: nowrap;
+		justify-content: space-between;
+		width: 96%;
+		max-width: 82.5rem;
+		margin: auto;
+		padding: 0;
+	}
+
+	#footer .left-section {
+		width: 21.875rem;
+    /* Reduzido de 409 para dar mais espaço às listas */
+		margin: 0;
+		text-align: left;
+	}
+
+	#footer .left-section .logo {
+		text-align: left;
+		margin-left: 0;
+		height: 3.75rem;
+    /* Reduzido de 70 para 60 */
+		margin-bottom: 1.25rem;
+	}
+
+	#footer .left-section p {
+		text-align: left;
+		margin-left: 0;
+	}
+
+	#footer .right-section {
+		margin: 0;
+		width: 53.125rem;
+    /* Aumentado de 609 para 850 para preencher a tela */
+		max-width: none;
+	}
+
+	#footer .right-section .lists {
+		width: 100%;
+		max-width: initial;
+		margin: 0;
+		display: flex;
+		justify-content: space-between;
+    /* Espalha as 3 colunas igualmente */;
+	}
+
+	#footer .right-section .lists ul {
+		padding: 0;
+		margin-bottom: 0;
+		margin-top: 0;
+	}
+
+	#footer .right-section .lists ul:nth-of-type(3) {
+		margin-top: 0;
+	}
+
+	#footer .right-section .lists ul:nth-of-type(3) li:first-of-type {
+		margin-bottom: 0;
+	}
+
+	#footer .right-section .lists ul li a {
+		position: relative;
+	}
+
+	#footer .right-section .lists ul li a:before {
+		content: '';
+		position: absolute;
+		display: block;
+		height: 0.125rem;
+		width: 0%;
+		background: var(--primary);
+		opacity: 1;
+		bottom: -0.1875rem;
+		left: 0;
+		transition: width .3s;
+	}
+
+	#footer .right-section .lists ul li a:hover:before {
+		width: 100%;
+	}
+
+	#footer .right-section .buttons {
+		justify-content: flex-start;
+	}
+
+	#footer .credit {
+		margin-top: 3.75rem;
+    /* Reduzido de 100 para 60 para diminuir o espaço final */;
+	}
+
+	#footer .credit .copyright {
+		display: inline-block;
+	}
 }
 /* Dark Mode */
 @media only screen and (min-width: 0em) {

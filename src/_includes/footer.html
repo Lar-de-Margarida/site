@@ -1,0 +1,67 @@
+<!-- ============================================ -->
+<!--                   Footer                     -->
+<!-- ============================================ -->
+
+<footer id="footer">
+    <div class="container">
+        <div class="left-section">
+            <a class="logo" href="/" aria-label="Voltar para a página inicial">
+                <img loading="lazy" decoding="async" src="/assets/images/logo.svg" alt="Logo do Lar de Margarida" width="528" height="156">
+            </a>
+            <p>
+                O Lar de Margarida é uma organização sem fins lucrativos dedicada ao acolhimento, proteção e desenvolvimento de crianças e adolescentes em situação de vulnerabilidade social em Cabo Frio, RJ.
+            </p>
+            <div class="social-icons">
+                <a href="https://instagram.com/SUA_CONTA_AQUI" target="_blank" rel="noopener" aria-label="Instagram">
+                    <img src="/assets/svgs/instagram-icone.svg" alt="" width="24" height="24">
+                </a>
+                <a href="https://facebook.com/SUA_PAGINA_AQUI" target="_blank" rel="noopener" aria-label="Facebook">
+                    <img src="/assets/svgs/facebook-icone.svg" alt="" width="24" height="24">
+                </a>
+            </div>
+        </div>
+
+        <div class="right-section">
+            <div class="lists">
+                <!-- Navegação -->
+                <ul>
+                    <li><h2>Navegação</h2></li>
+                    <li><a href="/">Início</a></li>
+                    <li><a href="/sobre/">Quem Somos</a></li>
+                    <li><a href="/atividades/">Atividades</a></li>
+                    <li><a href="/depoimentos/">Depoimentos</a></li>
+                    <li><a href="/fale-conosco/">Fale Conosco</a></li>
+                </ul>
+                <!-- Como Ajudar -->
+                <ul>
+                    <li><h2>Como Ajudar</h2></li>
+                    <li><a href="/apoie/">Doe Agora</a></li>
+                    <li><a href="/apoie/#voluntariado">Seja Voluntário</a></li>
+                    <li><a href="/apoie/#necessidades">Lista de Necessidades</a></li>
+                    <li><a href="/apoie/#parcerias">Parceiros</a></li>
+                </ul>
+                <!-- Contato -->
+                <ul>
+                    <li><h2>Contato</h2></li>
+                    <li>
+                        <a href="https://maps.google.com/?q={{ client.address.lineOne }} {{ client.address.lineTwo }}" target="_blank" rel="noopener">
+                            {{ client.address.lineOne }}<br>{{ client.address.lineTwo }}
+                        </a>
+                    </li>
+                    <li>
+                        <a href="https://wa.me/{{ client.phone }}" target="_blank" rel="noopener">{{ client.phoneFormatted }}</a>
+                    </li>
+                    <li>
+                        <a href="mailto:{{ client.email }}">Envie um e-mail</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <div class="credit">
+        <span>Projetado por</span>
+        <a href="https://github.com/Lar-de-Margarida/site" target="_self" rel="noopener">Lar de Margarida</a>
+        <br><span class="copyright"> ©  {{ client.ano }} Todos os direitos reservados </span><br>
+    </div>
+</footer>
