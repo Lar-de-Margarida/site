@@ -1,0 +1,71 @@
+---
+layout: 'base.html'
+description: 'Conheça as atividades e projetos pedagógicos, culturais e esportivos do Lar de Margarida.'
+metaTitle: 'Atividades e Projetos | Lar de Margarida'
+tagTitle: 'Atividades'
+preloadImg: '/images/contato2-1920w.webp'
+preloadCSS: '/css/atividades.css'
+permalink: 'atividades/'
+eleventyNavigation:
+    key: Atividades
+    order: 300
+---
+
+<!-- Insira código html abaixo -->
+
+<!-- ============================================ -->
+<!--                    LANDING                   -->
+<!-- ============================================ -->
+
+<section id="int-hero">
+  <h1 id="home-h">Nossas Atividades</h1>
+  {% image './src/images/contato2.png', 'banner', '', 'lazy', '(max-width: 400px) 400px, (max-width: 850px) 850px, 1920px'%}
+</section>
+
+<!-- ============================================ -->
+<!--                   Galeria                    -->
+<!-- ============================================ -->
+
+<section id="galeria">
+  <div class="cs-container">
+    <div class="cs-image-group">
+      <!-- Linha 1 -->
+      <div class="cs-row cs-row-1">
+        {% image './src/images/portfolio/port1.png', 'Crianças participando da oficina de artes', 'cs-picture cs-picture-1', 'lazy', '(max-width: 600px) 200px, 400px'%}
+        {% image './src/images/portfolio/port4.png', 'Voluntários ensinando crianças durante aula de reforço', 'cs-picture cs-picture-2', 'lazy', '(max-width: 600px) 200px, 400px'%}
+        {% image './src/images/portfolio/port7.png', 'Grupo de adolescentes em roda de conversa e cidadania', 'cs-picture cs-picture-3', 'lazy', '(max-width: 600px) 200px, 400px'%}
+        <!-- Para adicionar mais imagens, copie e cole aqui as tags de imagem desta linha, na ordem de cs-picture-1 a cs-picture-3, e elas manterão o mesmo layout-->
+      </div>
+      <!-- Linha 2 -->
+      <div class="cs-row cs-row-2">
+        {% image './src/images/portfolio/port2.png', 'Aula de música e descoberta de instrumentos', 'cs-picture cs-picture-1', 'lazy', '(max-width: 600px) 200px, 400px'%}
+        {% image './src/images/portfolio/port5.png', 'Momento de lanche e convívio social', 'cs-picture cs-picture-2', 'lazy', '(max-width: 600px) 200px, 400px'%}
+        {% image './src/images/portfolio/port8.png', 'Prática de esportes e atividades ao ar livre', 'cs-picture cs-picture-3', 'lazy', '(max-width: 600px) 200px, 400px'%}
+        <!-- Para adicionar mais imagens, copie e cole aqui as tags de imagem desta linha, na ordem de cs-picture-1 a cs-picture-3, e elas manterão o mesmo layout-->
+      </div>
+      <!-- Linha 3 -->
+      <div class="cs-row cs-row-3">
+        {% image './src/images/portfolio/port3.png', 'Atividades recreativas e brincadeiras no pátio', 'cs-picture cs-picture-1', 'lazy', '(max-width: 600px) 200px, 400px'%}
+        {% image './src/images/portfolio/port6.png', 'Comemoração de aniversário das crianças assistidas', 'cs-picture cs-picture-2', 'lazy', '(max-width: 600px) 200px, 400px'%}
+        {% image './src/images/portfolio/port9.png', 'Hora da leitura e conto de histórias', 'cs-picture cs-picture-3', 'lazy', '(max-width: 600px) 200px, 400px'%}
+        <!-- Para adicionar mais imagens, copie e cole aqui as tags de imagem desta linha, na ordem de cs-picture-1 a cs-picture-3, e elas manterão o mesmo layout-->
+      </div>
+    </div>
+    <a href="/apoie" class="button-solid">Apoie Nosso Trabalho</a>
+  </div>
+</section>
+
+<!-- ============================================ -->
+<!--             Chamado final para ação          -->
+<!-- ============================================ -->
+
+<section id="cta">
+  <div class="container">
+    <h2 class="title">Faça Parte Dessa <br> <span style="color: #FFBA19;">Corrente do Bem</span></h2>
+    <p>
+      Para mantermos todas essas atividades vivas e alcançarmos mais crianças, contamos com a sua solidariedade. Descubra como a sua ajuda pode gerar sorrisos e transformar futuros.
+    </p>
+    <a href="/apoie" class="button-solid">Descubra Como Ajudar</a>
+  </div>
+  {% image './src/images/contato2.png', 'banner', '', 'lazy', '(max-width: 400px) 400px, (max-width: 850px) 850px, 1920px'%}
+</section>
