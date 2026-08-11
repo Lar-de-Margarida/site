@@ -104,7 +104,7 @@
   }
   body.dark-mode #depoimentos .depoimento .desc {
     color: #fff;
-    opacity: .7;
+    opacity: 0.7;
   }
 }
 /*-- -------------------------- -->
@@ -123,7 +123,7 @@
     height: 100%;
     width: 100%;
     background: #000;
-    opacity: .7;
+    opacity: 0.7;
     top: 0;
     left: 0;
     z-index: -1;
@@ -213,7 +213,7 @@
     height: 100%;
     width: 100%;
     background: #000;
-    opacity: .7;
+    opacity: 0.7;
     top: 0;
     left: 0;
     z-index: 1;

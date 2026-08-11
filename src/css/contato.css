@@ -9,7 +9,7 @@
     /* 31px - 49px */
     --headerFontSize: clamp(1.9375rem, 4.5vw, 3.0625rem);
     --bodyFontSize: 1rem;
-    /* 60px - 100px no topo e no inferior */
+    /* 60px - 100px em cima e embaixo */
     --sectionPadding: clamp(3.75em, 7.82vw, 6.25em) 1rem;
   }
   #cs-contact {
@@ -30,7 +30,7 @@
     line-height: 1.2em;
     text-transform: uppercase;
     text-align: left;
-    letter-spacing: .1em;
+    letter-spacing: 0.1em;
     font-weight: 700;
     color: var(--primary);
     /* 8px - 12px */
@@ -89,7 +89,7 @@
     border-radius: 0.5rem;
     /* impede que a borda e o preenchimento afetem a altura */
     box-sizing: border-box;
-    transition: border .3s;
+    transition: border 0.3s;
   }
   #cs-contact #cs-form input:hover,
   #cs-contact #cs-form textarea:hover {
@@ -119,7 +119,7 @@
     display: inline-block;
     position: relative;
     z-index: 1;
-    /* impede que o preenchimento adicione à largura */
+    /* impede que o preenchimento afete a largura */
     box-sizing: border-box;
   }
   #cs-contact .cs-button-solid:before {
@@ -133,7 +133,7 @@
     left: 0;
     z-index: -1;
     border-radius: 0.25rem;
-    transition: width .3s;
+    transition: width 0.3s;
   }
   #cs-contact .cs-button-solid:hover {
     color: var(--bodyTextColorWhite);
@@ -149,7 +149,7 @@
     /* 20px - 40px left & right */
     padding: clamp(1.5rem, 3vw, 2.5rem) clamp(1.25rem, 3vw, 2.5rem);
     border-radius: 0.5rem;
-    /* corta os cantos da tag img*/
+    /* corta os cantos da tag img */
     overflow: hidden;
     display: flex;
     flex-direction: column;
@@ -180,14 +180,14 @@
     content: '';
     width: 0%;
     height: 2px;
-    /* cor atual do elemento pai */
+    /* cor atual do pai */
     background: currentColor;
     opacity: 1;
     position: absolute;
     display: block;
     bottom: -0.125rem;
     left: 0;
-    transition: width .3s;
+    transition: width 0.3s;
   }
   #cs-contact .cs-link:hover:before {
     width: 100%;
@@ -207,7 +207,7 @@
     top: 0;
     left: 0;
     z-index: -1;
-    transition: transform .6s;
+    transition: transform 0.6s;
   }
   #cs-contact .cs-bg-picture:before {
     /* sobreposição de cor de fundo */
@@ -273,7 +273,7 @@
     transform: scale(1.1);
   }
   #cs-contact .cs-block {
-    /* volta para o formato inline para permanecer alinhado com o restante do texto */
+    /* volta para o formato inline para permanecer "alinhado" com o restante do texto */
     display: inline-block;
   }
 }
@@ -316,6 +316,6 @@
   }
   body.dark-mode #cs-contact .cs-bg-picture img {
     /* permite que a cor de fundo do elemento pai transpareça e a escureça */
-    opacity: .5;
+    opacity: 0.5;
   }
 }

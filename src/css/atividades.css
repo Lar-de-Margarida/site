@@ -4,7 +4,7 @@
 /* Mobile - 360px - Contém animação ao passar o mouse */
 @media only screen and (min-width: 0em) {
   #galeria {
-    /* Centers button */
+    /* Centraliza botão */
     text-align: center;
     padding: var(--sectionPadding);
     position: relative;
@@ -100,7 +100,7 @@
     height: 100%;
     width: 100%;
     background: #000;
-    opacity: .7;
+    opacity: 0.7;
     top: 0;
     left: 0;
     z-index: -1;
@@ -190,7 +190,7 @@
     height: 100%;
     width: 100%;
     background: #000;
-    opacity: .7;
+    opacity: 0.7;
     top: 0;
     left: 0;
     z-index: 1;
