@@ -1,0 +1,159 @@
+---
+layout: 'base.html'
+description: 'Descubra como apoiar o Lar de Margarida. Seja voluntário, doe itens de necessidade ou faça uma parceria.'
+metaTitle: 'Como Ajudar e Apoiar | Lar de Margarida'
+tagTitle: 'Apoie'
+preloadImg: '/images/contato2-1920w.webp'
+preloadCSS: '/css/apoie.css'
+permalink: 'apoie/'
+eleventyNavigation:
+    key: Apoie
+    order: 700
+---
+
+<!-- Insira código html abaixo -->
+
+<!-- ============================================ -->
+<!--                    LANDING                   -->
+<!-- ============================================ -->
+
+<section id="int-hero">
+  <h1 id="home-h">Apoie Nosso Trabalho</h1>
+  {% image './src/images/contato2.png', 'banner lar de margarida', '', 'lazy', '(max-width: 850px) 850px, 1920px'%}
+</section>
+
+<!-- ============================================ -->
+<!--             SEÇÃO: VOLUNTARIADO              -->
+<!-- ============================================ -->
+
+<section id="voluntariado" style="padding: 5rem 1rem;">
+  <div class="container" style="max-width: 1120px; margin: auto;">
+    <div style="text-align: center; max-width: 700px; margin: 0 auto 3rem auto;">
+      <span class="cs-topper">Seja Voluntário</span>
+      <h2 class="cs-title">Doe seu tempo e talento</h2>
+      <p style="font-size: 1.125rem; line-height: 1.6; color: var(--bodyTextColor, #333);">
+        Nossos projetos só são possíveis graças às pessoas que dedicam seu tempo, conhecimento e amor para transformar a realidade das crianças e adolescentes de Cabo Frio. Seja ensinando, brincando ou ajudando nos bastidores, você é fundamental.
+      </p>
+    </div>
+
+    <!-- Grid de áreas de voluntariado -->
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; text-align: center;">
+
+      <div style="padding: 2rem 1rem; border: 1px solid #e0e0e0; border-radius: 8px; background: #fff;">
+        <img src="/assets/svgs/atividade1.svg" alt="" width="48" height="48" style="margin-bottom: 1rem;" loading="lazy">
+        <h3 style="margin-bottom: 0.5rem; font-size: 1.25rem;">Educação e Pedagogia</h3>
+        <p style="font-size: 0.95rem; color: #666;">Apoio no reforço escolar, alfabetização, leitura e contação de histórias no contraturno escolar.</p>
+      </div>
+
+      <div style="padding: 2rem 1rem; border: 1px solid #e0e0e0; border-radius: 8px; background: #fff;">
+        <img src="/assets/svgs/atividade2.svg" alt="" width="48" height="48" style="margin-bottom: 1rem;" loading="lazy">
+        <h3 style="margin-bottom: 0.5rem; font-size: 1.25rem;">Cultura e Esporte</h3>
+        <p style="font-size: 0.95rem; color: #666;">Ministrar oficinas de música, artes plásticas, dança, capoeira ou práticas esportivas aos finais de semana.</p>
+      </div>
+
+      <div style="padding: 2rem 1rem; border: 1px solid #e0e0e0; border-radius: 8px; background: #fff;">
+        <img src="/assets/svgs/atividade3.svg" alt="" width="48" height="48" style="margin-bottom: 1rem;" loading="lazy">
+        <h3 style="margin-bottom: 0.5rem; font-size: 1.25rem;">Apoio e Manutenção</h3>
+        <p style="font-size: 0.95rem; color: #666;">Ajudar na organização de eventos, arrecadação de recursos, manutenção do espaço e serviços gerais.</p>
+      </div>
+
+    </div>
+
+    <div style="text-align: center; margin-top: 3rem;">
+      <a href="/fale-conosco/" class="button-solid">Quero ser Voluntário</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================ -->
+<!--           SEÇÃO: NECESSIDADES                -->
+<!-- ============================================ -->
+
+<section id="necessidades" style="padding: 5rem 1rem; background-color: #f4f4f4;">
+  <div class="container" style="max-width: 1120px; margin: auto;">
+    <div style="text-align: center; max-width: 700px; margin: 0 auto 3rem auto;">
+      <span class="cs-topper">Doações e Necessidades</span>
+      <h2 class="cs-title">Como você pode contribuir</h2>
+      <p style="font-size: 1.125rem; line-height: 1.6; color: var(--bodyTextColor, #333);">
+        Toda ajuda é bem-vinda! Você pode contribuir com doações financeiras via PIX, que nos ajudam a pagar contas e manter o espaço, ou doando itens físicos que utilizamos no dia a dia das crianças.
+      </p>
+    </div>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 3rem; align-items: center;">
+
+      <!-- Bloco Doação Financeira (PIX) -->
+      <div style="background: #1C1C1C; color: #fff; padding: 2.5rem; border-radius: 8px; text-align: center;">
+        <h3 style="font-size: 1.5rem; margin-bottom: 1rem; color: var(--primary, #FFC107);">Doação via PIX</h3>
+        <p style="margin-bottom: 1.5rem; opacity: 0.9;">Escaneie o QR Code ou copie a chave abaixo. Sua doação garante lanches, materiais e contas em dia!</p>
+
+        <!-- Substituir por um QR Code real da ONG se tiver. No momento um placeholder -->
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=lardemargarida@yahoo.com" alt="QR Code para PIX Lar de Margarida" width="180" height="180" style="margin: 0 auto 1.5rem auto; display: block; background: #fff; padding: 10px; border-radius: 4px;" loading="lazy">
+
+        <p style="font-weight: bold; letter-spacing: 1px; background: #333; padding: 0.8rem; border-radius: 4px; word-break: break-all;">
+          CNPJ: 00.000.000/0001-00
+        </p>
+        <p style="font-size: 0.85rem; margin-top: 0.5rem; opacity: 0.7;">(Substituir pelo CNPJ ou chave PIX real)</p>
+      </div>
+
+      <!-- Bloco Lista de Itens -->
+      <div>
+        <h3 style="font-size: 1.5rem; margin-bottom: 1.5rem;">Itens que mais precisamos hoje:</h3>
+        <ul style="list-style: none; padding: 0; font-size: 1.1rem; color: var(--bodyTextColor, #333);">
+          <li style="margin-bottom: 0.75rem; display: flex; align-items: center;">
+            <span style="color: var(--primary, #FFBA19); font-size: 1.5rem; margin-right: 0.5rem;">✓</span>
+            Alimentos não perecíveis (arroz, feijão, macarrão)
+          </li>
+          <li style="margin-bottom: 0.75rem; display: flex; align-items: center;">
+            <span style="color: var(--primary, #FFBA19); font-size: 1.5rem; margin-right: 0.5rem;">✓</span>
+            Material escolar e de higiene pessoal
+          </li>
+          <li style="margin-bottom: 0.75rem; display: flex; align-items: center;">
+            <span style="color: var(--primary, #FFBA19); font-size: 1.5rem; margin-right: 0.5rem;">✓</span>
+            Roupas e calçados em bom estado (infanto-juvenil)
+          </li>
+          <li style="margin-bottom: 0.75rem; display: flex; align-items: center;">
+            <span style="color: var(--primary, #FFBA19); font-size: 1.5rem; margin-right: 0.5rem;">✓</span>
+            Itens de limpeza e desinfetantes
+          </li>
+          <li style="margin-bottom: 0.75rem; display: flex; align-items: center;">
+            <span style="color: var(--primary, #FFBA19); font-size: 1.5rem; margin-right: 0.5rem;">✓</span>
+            Brinquedos educativos e jogos de tabuleiro
+          </li>
+        </ul>
+        <p style="margin-top: 2rem; font-style: italic;">
+          Para combinar a entrega de doações físicas, entre em <a href="/fale-conosco/" style="color: var(--primary, #FFBA19); font-weight: bold;">contato conosco</a>.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============================================ -->
+<!--             SEÇÃO: PARCEIROS                 -->
+<!-- ============================================ -->
+
+<section id="parceiros" style="padding: 5rem 1rem;">
+  <div class="container" style="max-width: 1120px; margin: auto;">
+    <div style="text-align: center; max-width: 700px; margin: 0 auto 3rem auto;">
+      <span class="cs-topper">Parceiros e Apoiadores</span>
+      <h2 class="cs-title">Juntos por um futuro melhor</h2>
+      <p style="font-size: 1.125rem; line-height: 1.6; color: var(--bodyTextColor, #333);">
+        Empresas e instituições que acreditam no nosso trabalho e nos apoiam. Se a sua empresa quer fazer parte dessa rede do bem, falaremos sobre como criar projetos de responsabilidade social juntos.
+      </p>
+    </div>
+
+    <!-- Grid de Logos (Placeholder) -->
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 2rem; align-items: center; justify-items: center; margin-bottom: 3rem;">
+      <!-- Substitua por logos reais quando tiver -->
+      <img src="https://via.placeholder.com/180x80/cccccc/ffffff?text=Logo+Parceiro+1" alt="Logo Parceiro 1" style="max-width: 100%; opacity: 0.8; filter: grayscale(100%);" loading="lazy">
+      <img src="https://via.placeholder.com/180x80/cccccc/ffffff?text=Logo+Parceiro+2" alt="Logo Parceiro 2" style="max-width: 100%; opacity: 0.8; filter: grayscale(100%);" loading="lazy">
+      <img src="https://via.placeholder.com/180x80/cccccc/ffffff?text=Logo+Parceiro+3" alt="Logo Parceiro 3" style="max-width: 100%; opacity: 0.8; filter: grayscale(100%);" loading="lazy">
+      <img src="https://via.placeholder.com/180x80/cccccc/ffffff?text=Logo+Parceiro+4" alt="Logo Parceiro 4" style="max-width: 100%; opacity: 0.8; filter: grayscale(100%);" loading="lazy">
+    </div>
+
+    <div style="text-align: center;">
+      <a href="/fale-conosco/" class="button-solid">Seja um Parceiro</a>
+    </div>
+  </div>
+</section>
