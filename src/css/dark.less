@@ -45,12 +45,12 @@
     // Animação do Toggle do Modo Escuro
     body.dark-mode {
         #dark-mode-toggle {
-            .sun {
+            .sol {
                 transform: translate(-50%, -50%);
                 opacity: 1;
             }
 
-            .moon {
+            .lua {
                 transform: translate(-50%, -150%);
                 opacity: 0;
             }
@@ -83,14 +83,14 @@
 
         }
 
-        .moon {
+        .lua {
             z-index: 2;
             // propriedades de transição
             transition: transform .3s, opacity .3s, fill .3s;
             fill: #000; // --> altera a cor do gráfico da lua com base no fundo sendo mais claro ou escuro
         }
 
-        .sun {
+        .sol {
             z-index: 1;
             // propriedades de transição
             transform: translate(-50%, 100%);
@@ -111,7 +111,7 @@
         margin-left: 30/16rem;
         margin-bottom: 0/16rem;
 
-        .moon {
+        .lua {
             fill: #fff;
         }
     }
