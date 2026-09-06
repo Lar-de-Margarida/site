@@ -1,0 +1,14 @@
+---
+layout: 'base.html'
+description: "Meta-descrição da página"
+metaTitle: 'Título que aparece nas tags OG das redes sociais'
+tagTitle: 'Título que aparece no Google e é concatenado com | {{ cliente.nome }}'
+preloadImg: '/images/nomeImagem.formato'
+preloadCSS: '/css/nomeArquivo.css'
+permalink: 'pagina/'
+eleventyNavigation:
+    key: Nome de Navegação
+    order: 1000
+---
+
+<!-- Insira código html abaixo -->
