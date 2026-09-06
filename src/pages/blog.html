@@ -1,0 +1,85 @@
+---
+layout: 'base.html'
+description: 'Acompanhe todas as notícias recentemente publicadas pelo Lar de Margarida'
+metaTitle: 'Notícias | Lar de Margarida'
+tagTitle: 'Blog'
+preloadImg: '/images/contato2-1920w.webp'
+preloadCSS: '/css/blog.css'
+permalink: 'blog/'
+eleventyNavigation:
+    key: Notícias
+    order: 500
+---
+
+<!-- Insira código html abaixo -->
+<!-- ============================================ -->
+<!--                    LANDING                   -->
+<!-- ============================================ -->
+
+<section id="int-hero">
+    <h1 id="home-h">Blog</h1>
+    {% image './src/images/contato2.png', 'banner', '', 'lazy', '(max-width: 850px) 850px, 1920px'%}
+</section>
+
+<!-- ============================================ -->
+<!--    Conteúdo Principal das Notícias           -->
+<!-- ============================================ -->
+
+<div class="blog-container main-content-wrapper">
+    <!--Main content -->
+    <div class="main-content">
+        <!-- ============================================ -->
+        <!--                 Notícias                     -->
+        <!-- ============================================ -->
+
+        {% if collections.post | length == 0 %}
+            <h1>Sem posts recentes</h1>
+        {% endif %}
+        {%- for post in collections.post | reverse -%}
+            <article class="recent-articles">
+                <!--Imagem da Notícia Principal-->
+                <picture class="blog-mainImage">
+                    <img
+                        src="{{ post.data.image }}"
+                        alt="{{ post.data.imageAlt }}"
+                        width="795"
+                        height="400"
+                        decoding="async"
+/>
+                </picture>
+                <!--Informação da Notícia-->
+                <div class="article-group">
+                    <div class="blog-authorGroup">
+                        <!--Imagem do autor-->
+                        <picture class="blog-author-img">
+                            <img
+              src="/assets/svgs/profile.svg"
+              alt="house"
+              width="32"
+              height="32"
+              decoding="async"
+/>
+                        </picture>
+                        <span class="blog-author">{{ post.data.author }}</span>
+                        <span aria-hidden="true" class="blog-dot"></span>
+                        <!--Data da Notícia-->
+                        <span class="blog-date">{{ post.date | postDate }}</span>
+                    </div>
+                    <h2 class="blog-h1">
+                        {{ post.data.blogTitle }}
+                    </h2>
+                    <p class="blog-desc">
+                        {{ post.data.blogDescription }}
+                    </p>
+                    <a href="{{ post.url }}" class="blog-link">Saiba Mais!</a>
+                </div>
+            </article>
+        {%- endfor -%}
+    </div>
+
+    <!-- ============================================ -->
+    <!--           Notícias em Destaque               -->
+    <!-- ============================================ -->
+
+    {% include 'featured-post.html' %}
+</div>
