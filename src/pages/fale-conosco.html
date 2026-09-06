@@ -61,14 +61,14 @@ eleventyNavigation:
     <div class="cs-right-section">
       <!--E-mail-->
       <span class="cs-header">E-mail</span>
-      <a class="cs-link" href="mailto:{{ client.email }}">{{ client.email }}</a>
+      <a class="cs-link" href="mailto:{{ cliente.email }}">{{ cliente.email }}</a>
       <!--Telefone-->
       <span class="cs-header">Telefone</span>
-      <a class="cs-link" href="https://wa.me/{{ client.phone }}" target="_blank" rel="noopener">{{ client.phoneFormatted }}</a>
+      <a class="cs-link" href="https://wa.me/{{ cliente.telefone }}" target="_blank" rel="noopener">{{ cliente.telefoneFormatado }}</a>
       <!--Endereço-->
       <span class="cs-header">Endereço</span>
-      <a class="cs-link" href="{{ client.address.mapLink }}">{{ client.address.lineOne }},
-      <span class="cs-block">{{ client.address.lineTwo }}</span></a>
+      <a class="cs-link" href="{{ cliente.endereco.mapLink }}">{{ cliente.endereco.linhaUm }},
+      <span class="cs-block">{{ cliente.endereco.linhaDois }}</span></a>
 
       <!-- Imagem de fundo-->
       <div class="cs-bg-picture">

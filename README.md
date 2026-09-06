@@ -85,7 +85,7 @@ Depois acesse `http://localhost:8080/admin` no navegador.
 
 ### Dados centralizados
 Informações que aparecem em várias partes do site (nome da ONG, telefone,
-endereço, redes sociais) ficam em `src/_data/client.json`. Mudar ali
+endereço, redes sociais) ficam em `src/_data/cliente.json`. Mudar ali
 atualiza o site inteiro automaticamente - não precisa editar página por
 página.
 

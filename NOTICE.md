@@ -16,7 +16,7 @@ Base original: [Starter Kit V4 Eleventy](https://github.com/Oak-Harbor-Kits/Star
 ## Conteúdo institucional
 Textos, fotografias, logotipo e demais materiais de identidade visual do
 **Lar de Margarida** presentes neste repositório (em `src/pages`,
-`src/blog`, `src/images`, `src/_data/client.json`, etc.) **não** estão
+`src/blog`, `src/images`, `src/_data/cliente.json`, etc.) **não** estão
 cobertos pela licença MIT acima.
 
 ```

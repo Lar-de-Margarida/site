@@ -104,7 +104,7 @@ do Git**, não em um banco de dados proprietário do Netlify. Migrar é:
   (ver comentário no `.eleventy.js` e observar que isso gera versões otimizadas
   automaticamente)
 - Dados institucionais (nome, endereço, contato) centralizados em
-  `src/_data/client.json` altere ali, não espalhado pelas páginas
+  `src/_data/cliente.json` altere ali, não espalhado pelas páginas
 
 ---
 

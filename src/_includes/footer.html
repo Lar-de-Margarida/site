@@ -44,15 +44,15 @@
                 <ul>
                     <li><h2>Contato</h2></li>
                     <li>
-                        <a href="https://maps.google.com/?q={{ client.address.lineOne }} {{ client.address.lineTwo }}" target="_blank" rel="noopener">
-                            {{ client.address.lineOne }}<br>{{ client.address.lineTwo }}
+                        <a href="https://maps.google.com/?q={{ cliente.endereco.linhaUm }} {{ cliente.endereco.linhaDois }}" target="_blank" rel="noopener">
+                            {{ cliente.endereco.linhaUm }}<br>{{ cliente.endereco.linhaDois }}
                         </a>
                     </li>
                     <li>
-                        <a href="https://wa.me/{{ client.phone }}" target="_blank" rel="noopener">{{ client.phoneFormatted }}</a>
+                        <a href="https://wa.me/{{ cliente.telefone }}" target="_blank" rel="noopener">{{ cliente.telefoneFormatado }}</a>
                     </li>
                     <li>
-                        <a href="mailto:{{ client.email }}">Envie um e-mail</a>
+                        <a href="mailto:{{ cliente.email }}">Envie um e-mail</a>
                     </li>
                 </ul>
             </div>
@@ -62,6 +62,6 @@
     <div class="credit">
         <span>Projetado por</span>
         <a href="https://github.com/Lar-de-Margarida/site" target="_self" rel="noopener">Lar de Margarida</a>
-        <br><span class="copyright"> ©  {{ client.ano }} Todos os direitos reservados </span><br>
+        <br><span class="copyright"> ©  {{ cliente.ano }} Todos os direitos reservados </span><br>
     </div>
 </footer>

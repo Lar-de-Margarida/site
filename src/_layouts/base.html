@@ -6,7 +6,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
         <!--Substitua pelo link real-->
-        <link rel="canonical" href="https://{{ client.domain }}{{ page.url }}">
+        <link rel="canonical" href="https://{{ cliente.dominio }}{{ page.url }}">
 
         <meta name="description" content="{{ description }}">
         <meta name="keywords" content="">
@@ -15,7 +15,7 @@
         <meta property="og:title" content="{{ metaTitle }}"/>
         <meta property="og:description" content="{{ description }}"/>
         <meta property="og:type" content="website"/>
-        <meta property="og:url" content="https://{{ client.domain }}{{ page.url }}"/>
+        <meta property="og:url" content="https://{{ cliente.dominio }}{{ page.url }}"/>
         <meta property="og:image" content="/images/social.jpg"/>
         <meta property="og:image:secure_url" content="/images/social.jpg"/>
 
@@ -47,9 +47,9 @@
         <!--As demais páginas devem conter apenas o nome da página.-->
         <title>
             {% if page.url == '/'%}
-                {{ client.name }} | {{ tagTitle }} | {{ client.address.city }}, {{ client.address.county }}
+                {{ cliente.nome }} | {{ tagTitle }} | {{ cliente.endereco.cidade }}, {{ cliente.endereco.estado }}
             {% else %}
-                {{ tagTitle }} | {{ client.name }}
+                {{ tagTitle }} | {{ cliente.nome }}
             {% endif %}
         </title>
     </head>

@@ -1,0 +1,16 @@
+{
+  "nome": "Lar de Margarida",
+  "email": "xxxxxxxxxxx",
+  "telefone": "xxxxxxxxxxxxx",
+  "telefoneFormatado": "(xx) xxxxx-xxxx",
+  "endereco": {
+    "linhaUm": "xxx xxxxxx xxx xxxxxxx x",
+    "linhaDois": "xxx. xxxxxx xxxxxxx, xx xxx (xxxxxx)",
+    "cidade": "xxxx xxxx",
+    "estado": "xx",
+    "cep": "xxxxx-xxx",
+    "mapLink": "https://maps.app.goo.gl/RCtHWFagXS9UiGBQ6"
+  },
+  "dominio": "www.lardemargarida.org",
+  "ano": "2026"
+}
